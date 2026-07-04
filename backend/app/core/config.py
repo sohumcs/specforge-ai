@@ -14,6 +14,11 @@ class Settings(BaseSettings):
     ollama_base_url: str = "http://localhost:11434"
     ollama_model: str = "qwen3:4b"
 
+    database_url: str = (
+        "postgresql+psycopg2://"
+        "specforge:specforge_dev@localhost:5432/specforge"
+    )
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
